@@ -1,0 +1,6 @@
+{
+  "name": "Automated FCAM Assessor",
+  "description": "Automated Municipal Financial Sustainability Assessor for Malaysian local governments using the 5-Pillar FCAM framework and Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
